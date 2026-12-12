@@ -2,7 +2,7 @@
 
 A field-tested pre-flight checklist for warehouse engineers, 3PL operators, and ERP developers generating GS1-128 barcodes, SSCC-18 pallet/carton labels, Amazon FBA box/FNSKU labels, and raw Zebra ZPL files.
 
-Never upload sensitive customer ship-to addresses, ASN manifests, or supplier GS1 prefixes to third-party servers just to verify a check digit or render a thermal label. You can lint SSCC-18/GTIN Mod-10 check digits, preview `10` CSV rows, and inspect `Zebra .zpl` or `300-DPI` vector layouts locally in browser RAM at **[audit.intellifin.org/gs1](https://audit.intellifin.org/gs1/?utm_source=github&utm_medium=checklist)** (zero bytes uploaded, verifiable in browser DevTools).
+Never upload sensitive customer ship-to addresses, ASN manifests, or supplier GS1 prefixes to third-party servers just to verify a check digit or render a thermal label. You can lint SSCC-18/GTIN Mod-10 check digits, preview `10` CSV rows, and inspect `Zebra .zpl` or `300-DPI` vector layouts locally in browser RAM at **[wisebase.si/gs1](https://wisebase.si/gs1/?utm_source=github&utm_medium=checklist)** (zero bytes uploaded, verifiable in browser DevTools).
 
 ---
 
@@ -130,4 +130,4 @@ grep -E '\^(PW|LL|BY|BC|FD)' samples/sscc18_zebra_4x6_203dpi.zpl
 
 ## Live Browser Workbench (Zero Upload)
 
-Validate SSCC-18/GTIN Mod-10 check digits, inspect FNC1 identifier sequences, preview `Avery 5160` and `4x6` layouts, and generate raw Zebra `.zpl` or `300-DPI` vector SVG/PDF locally in your browser at **[https://audit.intellifin.org/gs1/](https://audit.intellifin.org/gs1/?utm_source=github&utm_medium=checklist)**.
+Validate SSCC-18/GTIN Mod-10 check digits, inspect FNC1 identifier sequences, preview `Avery 5160` and `4x6` layouts, and generate raw Zebra `.zpl` or `300-DPI` vector SVG/PDF locally in your browser at **[https://wisebase.si/gs1/](https://wisebase.si/gs1/?utm_source=github&utm_medium=checklist)**.
